@@ -1,0 +1,18 @@
+[project]
+name = "bmrc-jupyter"
+version = "0.1.0"
+description = "Cluster Jupyter environment"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = ">=3.10"
+jupyter = "*"
+jupyterlab = "*"
+ipykernel = "*"
+notebook = "*"
+numpy = "*"
+matplotlib = "*"
+
+[tasks]
+jupyter = { cmd = "jupyter lab --no-browser --ip=0.0.0.0", description = "Start Jupyter Lab" }
